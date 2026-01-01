@@ -1,0 +1,6 @@
+/build/
+/.dart_tool/
+/ios/Pods/
+.idea/
+*.log
+.env
