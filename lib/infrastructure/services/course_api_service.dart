@@ -4,7 +4,7 @@ import '../../domain/models/video_details_model.dart';
 
 class CourseApiService {
   final DioClient _dioClient = DioClient();
-
+//apiservice
   Future<VideoDetailsResponse> getVideoDetails() async {
     try {
       final response = await _dioClient.get(ApiEndpoints.videoDetails);
